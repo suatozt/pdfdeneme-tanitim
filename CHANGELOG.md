@@ -4,6 +4,13 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.6.4] — 07.12.2026
+**PDF Kırpıcıda %185 Varsayılan Görünüm & Akıllı Kaydırmalı Seçim**
+- PDF soru kırpıcıda varsayılan yakınlaştırma %185 seviyesine çıkarıldı.
+- Kırpma seçimi yaparken fare tekerleğiyle aşağı/yukarı kaydırıldığında veya ekran kenarına yaklaşıldığında seçim alanının imleci canlı olarak takip etmesi ve otomatik kaydırma yapması sağlandı.
+
+---
+
 ## [v2.6.3] — 07.12.2026
 **Resim Kırpıcıda Otomatik Kırpma**
 - Resimden soru kırpma aracında fare bırakıldığı anda (ekstra "Seçili Alanı Kırp" butonuna basmaya gerek kalmadan) PDF kırpıcıdaki gibi otomatik kırpma ve önizleme açılması sağlandı.
