@@ -4,6 +4,12 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.6.5] — 07.12.2026
+**Dizgi Stüdyosu Kararlılık İyileştirmesi**
+- Dizgi stüdyosunda bellek aşımına (Out of Memory) yol açabilen "Yatay" kağıt yönü seçeneği kaldırılarak kararlı Dikey A4 standardı sabitlendi.
+
+---
+
 ## [v2.6.4] — 07.12.2026
 **PDF Kırpıcıda %185 Varsayılan Görünüm & Akıllı Kaydırmalı Seçim**
 - PDF soru kırpıcıda varsayılan yakınlaştırma %185 seviyesine çıkarıldı.
