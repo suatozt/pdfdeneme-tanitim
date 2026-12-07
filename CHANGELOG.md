@@ -4,6 +4,12 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.6.3] — 07.12.2026
+**Resim Kırpıcıda Otomatik Kırpma**
+- Resimden soru kırpma aracında fare bırakıldığı anda (ekstra "Seçili Alanı Kırp" butonuna basmaya gerek kalmadan) PDF kırpıcıdaki gibi otomatik kırpma ve önizleme açılması sağlandı.
+
+---
+
 ## [v2.6.2] — 07.12.2026
 **Yüksek Çözünürlüklü PDF Kırpıcı**
 - PDF soru kırpıcıda varsayılan yakınlaştırma %85 yerine %140 olarak büyütüldü.
