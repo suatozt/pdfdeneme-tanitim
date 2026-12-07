@@ -4,6 +4,13 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.6.2] — 07.12.2026
+**Yüksek Çözünürlüklü PDF Kırpıcı**
+- PDF soru kırpıcıda varsayılan yakınlaştırma %85 yerine %140 olarak büyütüldü.
+- Kırpılan soru görsellerinin her yakınlaştırmada keskin ve net çıkması için arka plan PDF işleme çözünürlüğü en az 3x (HD) seviyesine yükseltildi.
+
+---
+
 ## [v2.6.1] — 07.12.2026
 **Yeni Üye Bildirimi & Otomatik Sürüm Yayınlama**
 - Platforma yeni bir okul/üye kaydolduğunda yönetici e-postasına anlık bilgilendirme maili gönderilmesi eklendi.
