@@ -4,6 +4,13 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.6.6] — 09.12.2026
+**Silinen Sınavların Kalıcı Olarak Kaldırılması**
+- Silinen örnek veya eski sınavların sayfa yenilendiğinde bulut senkronizasyonuyla geri gelmesine yol açan hata giderildi.
+- Açılışta değişmemiş sınavların gereksiz yere tekrar buluta yüklenmesi engellendi.
+
+---
+
 ## [v2.6.5] — 07.12.2026
 **Dizgi Stüdyosu Kararlılık İyileştirmesi**
 - Dizgi stüdyosunda bellek aşımına (Out of Memory) yol açabilen "Yatay" kağıt yönü seçeneği kaldırılarak kararlı Dikey A4 standardı sabitlendi.
