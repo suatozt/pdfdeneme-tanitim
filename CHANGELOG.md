@@ -4,6 +4,13 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.7.2] — 12.12.2026
+**Kitapçık Stüdyosu Mobil Uyumu**
+- Kitapçık Stüdyosu cep telefonlarında doğrudan A4 önizleme ve ekrana otomatik sığdırılmış zoom ile açılacak şekilde güncellendi.
+- Ayarlar paneli mobilde açılır/kapanır yan çekmece (drawer) haline getirildi; üst araç çubuğu ve hızlı zoom/cevap kontrolleri telefon ekranlarına uyarlandı.
+
+---
+
 ## [v2.7.1] — 12.12.2026
 **Yönetici Sayfası Mobil Kart Görünümü**
 - Yönetici panelindeki Sınav Listesi ve Öğretmenler tabloları cep telefonlarında tüm işlem butonlarını (Yeni Sınav Oluştur, A/B Kitapçığı, Soru Ekle, Düzenle, Sil) gösteren mobil kartlara dönüştürüldü.
