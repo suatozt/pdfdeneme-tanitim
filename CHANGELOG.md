@@ -4,6 +4,12 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.7.1] — 12.12.2026
+**Yönetici Sayfası Mobil Kart Görünümü**
+- Yönetici panelindeki Sınav Listesi ve Öğretmenler tabloları cep telefonlarında tüm işlem butonlarını (Yeni Sınav Oluştur, A/B Kitapçığı, Soru Ekle, Düzenle, Sil) gösteren mobil kartlara dönüştürüldü.
+
+---
+
 ## [v2.7.0] — 12.12.2026
 **Tam Mobil Uyumluluk & Dokunmatik Soru Kırpma**
 - Öğretmen Soru Paneli cep telefonları ve tabletler için 3 sütunlu dokunmatik eylem butonları ve taşmayan ders seçimiyle yeniden düzenlendi.
