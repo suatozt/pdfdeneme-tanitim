@@ -4,6 +4,12 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.7.4] — 12.12.2026
+**Mobil Soru Paneli Katman Düzeltmesi**
+- Mobilde soru düzenleme alt paneli açıldığında Sorun / Öneri Bildir simgesinin Alt Boşluk ayarının üzerine binmesi giderildi.
+
+---
+
 ## [v2.7.3] — 12.12.2026
 **Mobilde Soru Detay & Düzenleme Menüsü**
 - Kitapçık Stüdyosunda masaüstünde hover ile açılan soru düzenleme menüsü, mobilde sorunun üzerine dokununca ekranın altında açılan dokunmatik panele dönüştürüldü.
