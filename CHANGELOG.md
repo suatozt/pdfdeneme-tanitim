@@ -4,6 +4,13 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.7.3] — 12.12.2026
+**Mobilde Soru Detay & Düzenleme Menüsü**
+- Kitapçık Stüdyosunda masaüstünde hover ile açılan soru düzenleme menüsü, mobilde sorunun üzerine dokununca ekranın altında açılan dokunmatik panele dönüştürüldü.
+- Genişlik (Sütun/Tam Sayfa), yukarı/aşağı taşıma, yeni sayfa/sütun kesmesi, çerçeve, soru boyutu ve üst/alt boşluk ayarları mobilden tek dokunuşla kullanılabilir hale getirildi.
+
+---
+
 ## [v2.7.2] — 12.12.2026
 **Kitapçık Stüdyosu Mobil Uyumu**
 - Kitapçık Stüdyosu cep telefonlarında doğrudan A4 önizleme ve ekrana otomatik sığdırılmış zoom ile açılacak şekilde güncellendi.
