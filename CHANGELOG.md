@@ -4,6 +4,15 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.7.0] — 12.12.2026
+**Tam Mobil Uyumluluk & Dokunmatik Soru Kırpma**
+- Öğretmen Soru Paneli cep telefonları ve tabletler için 3 sütunlu dokunmatik eylem butonları ve taşmayan ders seçimiyle yeniden düzenlendi.
+- PDF ve Resim soru kırpıcılarına parmakla sürükleyerek kesme (Touch Support) ve mobilde "Seç & Kırp / Sayfayı Kaydır" mod geçişi eklendi.
+- Yönetici yan menüsü küçük ekranlarda üst yatay menü şeridine dönüştürülerek telefonlardan tüm sayfalara rahat erişim sağlandı.
+- Üst navigasyon çubuğu (Navbar) mobil ekran boyutlarına göre kompakt hale getirildi.
+
+---
+
 ## [v2.6.6] — 09.12.2026
 **Silinen Sınavların Kalıcı Olarak Kaldırılması**
 - Silinen örnek veya eski sınavların sayfa yenilendiğinde bulut senkronizasyonuyla geri gelmesine yol açan hata giderildi.
