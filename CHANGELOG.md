@@ -4,6 +4,13 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.7.5] — 12.12.2026
+**Mobil Yönetici Sandviç Menüsü**
+- Yönetici panelinde mobildeki yatay kaydırılabilir sekme çubuğu kaldırılarak açılır/kapanır sandviç (hamburger) menü çekmecesine dönüştürüldü.
+- Üst çubukta aktif bölüm adı, yeni bildirim göstergesi ve tek dokunuşla Kitapçık Stüdyosuna geçiş butonu yer alıyor.
+
+---
+
 ## [v2.7.4] — 12.12.2026
 **Mobil Soru Paneli Katman Düzeltmesi**
 - Mobilde soru düzenleme alt paneli açıldığında Sorun / Öneri Bildir simgesinin Alt Boşluk ayarının üzerine binmesi giderildi.
