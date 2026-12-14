@@ -4,6 +4,14 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.9.0] — 15.12.2026
+**Tamamlanan Sınavları İşaretleme & Aktif Listeden Gizleme**
+- Sınav Listesinde (masaüstü ve mobil) her sınavın yanına "Tamamlandı / Bitti" işaretleme butonu eklendi.
+- Tamamlanan sınavlar listede yeşil tonlu farklı renkte ve "Bitti / Tamamlandı" rozetiyle ayrıştırılır.
+- Tamamlandı olarak işaretlenen sınavlar yalnızca Sınav Listesinde görünür; üstteki Aktif Sınav seçici menüsünde ve soru ekleme ekranındaki seçeneklerde gizlenir.
+
+---
+
 ## [v2.8.5] — 14.12.2026
 **Soru Eklerken Kazanım Zorunluluğu Kaldırıldı**
 - PDF kırpıcı, resim kırpıcı, hızlı yapıştır ve manuel soru editöründe soru eklerken öğrenme çıktısı (kazanım) seçme zorunluluğu kaldırıldı.
