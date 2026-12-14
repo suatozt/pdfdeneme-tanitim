@@ -4,6 +4,14 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.8.0] — 14.12.2026
+**Yapay Zeka ile Toplu Kazanım Tespiti (Pilot)**
+- Öğretmen Soru Panelinde ders bazlı "Kazanımları Otomatik Getir" butonu eklendi.
+- Gemini Vision desteğiyle hem metin hem PDF/resimden kırpılmış görsel sorular analiz edilerek resmi MEB kazanımları (LEARNING_OUTCOMES_DB) otomatik doldurulur.
+- Kota koruması için şimdilik Şehit Murat Düger Ortaokulu ve Ana Yönetici hesaplarında 5’erli toplu paketler halinde çalışacak şekilde devreye alındı.
+
+---
+
 ## [v2.7.6] — 14.12.2026
 **Tam Sayfa Soru Rozeti Kaldırıldı**
 - Tam sayfa genişliğine alınan soruların sağ üst köşesinde görünen "Tam Sayfa Genişliği" etiketi kaldırıldı.
