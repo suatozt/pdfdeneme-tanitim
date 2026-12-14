@@ -4,6 +4,13 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.8.1] — 14.12.2026
+**Yapay Zeka Kazanım Analizi Hız ve Boyut İyileştirmesi**
+- Büyük boyutlu soru görsellerinin Vercel istek sınırına (413) takılmaması için analiz öncesi otomatik hafif sıkıştırma eklendi.
+- Model daha hızlı ve günlük 500 istek ücretsiz kotasına sahip gemini-3.5-flash-lite sürümüne geçirildi.
+
+---
+
 ## [v2.8.0] — 14.12.2026
 **Yapay Zeka ile Toplu Kazanım Tespiti (Pilot)**
 - Öğretmen Soru Panelinde ders bazlı "Kazanımları Otomatik Getir" butonu eklendi.
