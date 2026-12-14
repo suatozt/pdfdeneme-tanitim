@@ -4,6 +4,12 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.8.2] — 14.12.2026
+**Kazanım Seçimi Pop-up Pencereye Taşındı**
+- Soru kartındaki kazanım butonuna tıklandığında kartın altında sıkışık alan yerine ferah bir pop-up pencere açılacak şekilde güncellendi.
+
+---
+
 ## [v2.8.1] — 14.12.2026
 **Yapay Zeka Kazanım Analizi Hız ve Boyut İyileştirmesi**
 - Büyük boyutlu soru görsellerinin Vercel istek sınırına (413) takılmaması için analiz öncesi otomatik hafif sıkıştırma eklendi.
