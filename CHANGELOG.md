@@ -4,6 +4,14 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.8.3] — 14.12.2026
+**Nokta Atışı Kazanım Analizi & Akıllı Kart Gösterimi**
+- Yapay zeka kazanım analizinde birincil model olarak gemini-4-hydrogen (kota dolduğunda otomatik gemini-3.5-flash-lite yedeklemesi) ve konu özeti + resmi kod eşleştirmesi eklendi.
+- Alt becerileri (çözümleme, yuvarlama, sıralama, çarpma/bölme, çarpan bulma) ayırt ederek birebir kazanım seçimi güçlendirildi.
+- Soru kartlarındaki kazanım etiketinde tekrarlayan "Gerçek yaşam durumlarında..." öneki sadeleştirilerek gerçek konu başlığının görünmesi sağlandı.
+
+---
+
 ## [v2.8.2] — 14.12.2026
 **Kazanım Seçimi Pop-up Pencereye Taşındı**
 - Soru kartındaki kazanım butonuna tıklandığında kartın altında sıkışık alan yerine ferah bir pop-up pencere açılacak şekilde güncellendi.
