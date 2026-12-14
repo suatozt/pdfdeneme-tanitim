@@ -4,6 +4,12 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.9.1] — 15.12.2026
+**Sınav İsmine Tıklayınca Akıllı Yönlendirme**
+- Sınav Listesinde bir sınavın adına tıklandığında sorular henüz tamamlanmamışsa doğrudan soru ekleme ekranı (eksik ilk dersten) açılır; sorular tamamsa Kitapçık Stüdyosu açılır.
+
+---
+
 ## [v2.9.0] — 15.12.2026
 **Tamamlanan Sınavları İşaretleme & Aktif Listeden Gizleme**
 - Sınav Listesinde (masaüstü ve mobil) her sınavın yanına "Tamamlandı / Bitti" işaretleme butonu eklendi.
