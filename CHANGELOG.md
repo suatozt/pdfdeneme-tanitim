@@ -4,6 +4,12 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.7.6] — 14.12.2026
+**Tam Sayfa Soru Rozeti Kaldırıldı**
+- Tam sayfa genişliğine alınan soruların sağ üst köşesinde görünen "Tam Sayfa Genişliği" etiketi kaldırıldı.
+
+---
+
 ## [v2.7.5] — 12.12.2026
 **Mobil Yönetici Sandviç Menüsü**
 - Yönetici panelinde mobildeki yatay kaydırılabilir sekme çubuğu kaldırılarak açılır/kapanır sandviç (hamburger) menü çekmecesine dönüştürüldü.
