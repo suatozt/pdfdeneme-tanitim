@@ -4,6 +4,12 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.8.4] — 14.12.2026
+**Kazanım Analizi Zaman Aşımı (504) Düzeltmesi**
+- Vercel sunucu zaman aşımını (HTTP 504) önlemek için paket boyutu 3 soruya düşürüldü ve hızlı gemini-3.5-flash-lite modeliyle konu özeti + resmi kod eşleştirmesi korundu.
+
+---
+
 ## [v2.8.3] — 14.12.2026
 **Nokta Atışı Kazanım Analizi & Akıllı Kart Gösterimi**
 - Yapay zeka kazanım analizinde birincil model olarak gemini-4-hydrogen (kota dolduğunda otomatik gemini-3.5-flash-lite yedeklemesi) ve konu özeti + resmi kod eşleştirmesi eklendi.
