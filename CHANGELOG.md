@@ -4,6 +4,12 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.8.5] — 14.12.2026
+**Soru Eklerken Kazanım Zorunluluğu Kaldırıldı**
+- PDF kırpıcı, resim kırpıcı, hızlı yapıştır ve manuel soru editöründe soru eklerken öğrenme çıktısı (kazanım) seçme zorunluluğu kaldırıldı.
+
+---
+
 ## [v2.8.4] — 14.12.2026
 **Kazanım Analizi Zaman Aşımı (504) Düzeltmesi**
 - Vercel sunucu zaman aşımını (HTTP 504) önlemek için paket boyutu 3 soruya düşürüldü ve hızlı gemini-3.5-flash-lite modeliyle konu özeti + resmi kod eşleştirmesi korundu.
