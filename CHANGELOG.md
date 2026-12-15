@@ -4,6 +4,12 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.9.5] — 15.12.2026
+**T.C. İnkılap Tarihi Kazanım Eşleştirme Düzeltmesi**
+- "T.C. İnkılap Tarihi ve Atatürkçülük" ders adındaki "Atatürkçülük" kelimesi içinde "turk" geçtiği için 8. sınıf kazanımlarında Türkçe çıktılarının listelenmesi sorunu düzeltildi; artık doğrudan resmi İTA.8 kazanımları getiriliyor.
+
+---
+
 ## [v2.9.4] — 15.12.2026
 **503 Yoğunluk Hatasında Otomatik Yedek Model Geçişi**
 - Google sunucularında geçici 503 yoğunluk (UNAVAILABLE) veya 429 kota hatası oluştuğunda sistemin kesilmeden otomatik olarak yedek modellere (gemini-3.1-flash-lite / gemini-4-hydrogen) geçmesi sağlandı.
