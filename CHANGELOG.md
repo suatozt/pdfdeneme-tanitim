@@ -4,6 +4,13 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.11.0] — 15.12.2026
+**Sözel ve Sayısal Ayrı Sayfa Numaralandırma (Ayrı Kitapçık Baskısı)**
+- Kitapçık Stüdyosu > Kitapçık sekmesine "Sayfa Numarasını Sözel ve Sayısal Ayrı Hesapla" seçeneği eklendi.
+- İşaretlendiğinde Sözel ve Sayısal bölümleri ayrı kitapçık olarak basılabilmesi için kendi içinde 1. sayfadan ve kitapçık başlığıyla başlar (ör. Sözel 1/5..5/5, Sayısal 1/4..4/4).
+
+---
+
 ## [v2.10.2] — 15.12.2026
 **Sınav Listesi Sadeleştirmesi**
 - Sınav Listesi altındaki ek raporlama bölümü kaldırıldı; detaylı cevap ve kazanım eksik raporu doğrudan DURUM / SORU DURUMU üzerine gelince açılan pop-up üzerinden sunulur.
