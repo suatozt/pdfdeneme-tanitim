@@ -4,6 +4,12 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.10.1] — 15.12.2026
+**Varsayılan "Tümü A" Cevapları Raporlama Kontrolü**
+- Bir dersteki tüm soruların cevabı varsayılan olarak "A" kaldığında raporlama bölümünde ve durum pop-up ekranında cevabı girilmemiş soru olarak sayılması sağlandı.
+
+---
+
 ## [v2.10.0] — 15.12.2026
 **Aktif Sınavlar Raporlama & Durum Hover Pop-up Raporu**
 - Sınav Listesinin altına aktif (tamamlanmamış) sınavlar için "Aktif Sınavlar Raporlama" bölümü eklendi: cevabı girilmemiş ders ve soru sayıları ile kazanımı girilmemiş ders ve soru sayıları listelenir.
