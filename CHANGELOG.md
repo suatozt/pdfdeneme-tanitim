@@ -4,6 +4,13 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.10.0] — 15.12.2026
+**Aktif Sınavlar Raporlama & Durum Hover Pop-up Raporu**
+- Sınav Listesinin altına aktif (tamamlanmamış) sınavlar için "Aktif Sınavlar Raporlama" bölümü eklendi: cevabı girilmemiş ders ve soru sayıları ile kazanımı girilmemiş ders ve soru sayıları listelenir.
+- DURUM ve SORU DURUMU sütunlarının üzerine gelindiğinde açılan pop-up rapor ekranı güncellenerek her ders için soru durumu, cevapsız soru sayısı ve kazanımsız soru sayısı detaylarını gösterecek hale getirildi.
+
+---
+
 ## [v2.9.6] — 15.12.2026
 **503 Yoğunluk Koruması Genişletildi**
 - Yapay zeka kazanım analizinde 5 yedekli model zinciri (3.5 Flash Lite, 3.1 Flash Lite, 3.8 Flash, 3 Flash, 4 Hydrogen) ve 503 yoğunlukta otomatik bekle-tekrarla mekanizması eklendi.
