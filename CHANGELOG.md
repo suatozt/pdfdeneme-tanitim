@@ -4,6 +4,12 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.9.2] — 15.12.2026
+**Paragraf Sorularında Kazanım Analizi Hızlandırması**
+- Uzun Türkçe/paragraf sorularında Vercel 504 zaman aşımını önlemek için paket boyutu 2 soruya düşürüldü, görseller 750px JPEG olarak hafifletildi ve zaman aşımında otomatik tekli deneme eklendi.
+
+---
+
 ## [v2.9.1] — 15.12.2026
 **Sınav İsmine Tıklayınca Akıllı Yönlendirme**
 - Sınav Listesinde bir sınavın adına tıklandığında sorular henüz tamamlanmamışsa doğrudan soru ekleme ekranı (eksik ilk dersten) açılır; sorular tamamsa Kitapçık Stüdyosu açılır.
