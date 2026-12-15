@@ -4,6 +4,13 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.9.3] — 15.12.2026
+**Kazanım Analizi 10 Kat Hızlandırıldı & Kota Tasarrufu**
+- 40+ saniye süren interactions API çağrısı yerine 1–4 saniyede yanıt veren generateContent motoruna geçildi.
+- 5 soru tek istekte gönderilerek hem çok hızlı analiz hem de günlük ücretsiz kotada %60+ tasarruf sağlandı (429 kota durumunda otomatik gemini-3.1-flash-lite yedeklemesi eklendi).
+
+---
+
 ## [v2.9.2] — 15.12.2026
 **Paragraf Sorularında Kazanım Analizi Hızlandırması**
 - Uzun Türkçe/paragraf sorularında Vercel 504 zaman aşımını önlemek için paket boyutu 2 soruya düşürüldü, görseller 750px JPEG olarak hafifletildi ve zaman aşımında otomatik tekli deneme eklendi.
