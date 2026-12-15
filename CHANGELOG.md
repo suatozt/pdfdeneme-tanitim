@@ -4,6 +4,12 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.9.6] — 15.12.2026
+**503 Yoğunluk Koruması Genişletildi**
+- Yapay zeka kazanım analizinde 5 yedekli model zinciri (3.5 Flash Lite, 3.1 Flash Lite, 3.8 Flash, 3 Flash, 4 Hydrogen) ve 503 yoğunlukta otomatik bekle-tekrarla mekanizması eklendi.
+
+---
+
 ## [v2.9.5] — 15.12.2026
 **T.C. İnkılap Tarihi Kazanım Eşleştirme Düzeltmesi**
 - "T.C. İnkılap Tarihi ve Atatürkçülük" ders adındaki "Atatürkçülük" kelimesi içinde "turk" geçtiği için 8. sınıf kazanımlarında Türkçe çıktılarının listelenmesi sorunu düzeltildi; artık doğrudan resmi İTA.8 kazanımları getiriliyor.
