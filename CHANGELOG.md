@@ -4,6 +4,12 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.9.4] — 15.12.2026
+**503 Yoğunluk Hatasında Otomatik Yedek Model Geçişi**
+- Google sunucularında geçici 503 yoğunluk (UNAVAILABLE) veya 429 kota hatası oluştuğunda sistemin kesilmeden otomatik olarak yedek modellere (gemini-3.1-flash-lite / gemini-4-hydrogen) geçmesi sağlandı.
+
+---
+
 ## [v2.9.3] — 15.12.2026
 **Kazanım Analizi 10 Kat Hızlandırıldı & Kota Tasarrufu**
 - 40+ saniye süren interactions API çağrısı yerine 1–4 saniyede yanıt veren generateContent motoruna geçildi.
