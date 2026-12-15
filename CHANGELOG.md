@@ -4,6 +4,13 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.12.0] — 15.12.2026
+**Dar Sorularda Tek Sütunlu Ders Başlık Şeridi & Sütun Devamı**
+- İki sütunlu kitapçıklarda bir dersin ilk sorusu dar (tek sütunluk) ise ders başlık şeridi iki sütunu birden kaplamak yerine tek sütunun içine kompakt şekilde yerleştirilir.
+- Önceki ders bittiğinde sağdaki boş sütun boşa kalmaz; yeni dersin başlık şeridi ve soruları doğrudan mevcut sütundan / sağ sütundan devam eder.
+
+---
+
 ## [v2.11.0] — 15.12.2026
 **Sözel ve Sayısal Ayrı Sayfa Numaralandırma (Ayrı Kitapçık Baskısı)**
 - Kitapçık Stüdyosu > Kitapçık sekmesine "Sayfa Numarasını Sözel ve Sayısal Ayrı Hesapla" seçeneği eklendi.
