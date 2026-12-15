@@ -4,6 +4,12 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.10.2] — 15.12.2026
+**Sınav Listesi Sadeleştirmesi**
+- Sınav Listesi altındaki ek raporlama bölümü kaldırıldı; detaylı cevap ve kazanım eksik raporu doğrudan DURUM / SORU DURUMU üzerine gelince açılan pop-up üzerinden sunulur.
+
+---
+
 ## [v2.10.1] — 15.12.2026
 **Varsayılan "Tümü A" Cevapları Raporlama Kontrolü**
 - Bir dersteki tüm soruların cevabı varsayılan olarak "A" kaldığında raporlama bölümünde ve durum pop-up ekranında cevabı girilmemiş soru olarak sayılması sağlandı.
