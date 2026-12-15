@@ -4,6 +4,12 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.12.1] — 15.12.2026
+**Ders Başlığı Altındaki İlk Soru Boşluğu Sabitlendi**
+- Ayarlardan sorular arası boşluk artırıldığında tek sütunlu ders başlık şeritlerinin hemen altındaki ilk sorunun üst boşluğunun artması engellendi; ilk soru her zaman varsayılan kompakt boşlukta kalır.
+
+---
+
 ## [v2.12.0] — 15.12.2026
 **Dar Sorularda Tek Sütunlu Ders Başlık Şeridi & Sütun Devamı**
 - İki sütunlu kitapçıklarda bir dersin ilk sorusu dar (tek sütunluk) ise ders başlık şeridi iki sütunu birden kaplamak yerine tek sütunun içine kompakt şekilde yerleştirilir.
