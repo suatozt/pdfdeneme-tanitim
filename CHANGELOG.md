@@ -4,6 +4,13 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.13.3] — 17.12.2026
+**Cevap Kontrolü 2.5x Hızlandırıldı**
+- Cevap kontrolü 3’erli gruplar ve 2 paralel istek havuzuyla çalışacak şekilde hızlandırıldı.
+- Soru görselleri 900px / %76 JPEG optimizasyonu ile daha hızlı iletilip analiz edilir.
+
+---
+
 ## [v2.13.2] — 17.12.2026
 **Cevap Kontrolü Zaman Aşımı (504) Giderildi**
 - Cevap kontrolünde hızlı Gemini 3.8 Flash modeli önceliklendirildi ve model başına 18 sn zaman aşımı koruması eklendi.
