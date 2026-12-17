@@ -4,6 +4,12 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.13.9] — 18.12.2026
+**Excel Cevap Anahtarı Ders İsimleri Kısaltıldı**
+- Excel cevap anahtarı aktarımında "T.C. İnkılap Tarihi ve Atatürkçülük" dersi "İnkılap", "Din Kültürü ve Ahlak Bilgisi" dersi "Din.Kül.ve Ahl.Bil", "İngilizce (Yabancı Dil)" dersi ise "İngilizce" olarak kaydedilir.
+
+---
+
 ## [v2.13.8] — 17.12.2026
 **Cevap Kontrol Raporunda "Cevabı Biliyorum, Bana Güven" Onayı**
 - Cevap Kontrol Raporu penceresine "Cevabı Biliyorum, Bana Güven" butonu eklendi; öğretmen mevcut cevabı onayladığında ders yeniden "Kontrol Edildi" (Kontrol ✓) durumuna geçer.
