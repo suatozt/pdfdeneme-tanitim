@@ -4,6 +4,20 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.13.5] — 17.12.2026
+**Cevap Kontrolünde Yüksek Düşünme (HIGH Thinking) Aktif Edildi**
+- gemini-3.5-flash-lite modelinde ThinkingLevel.HIGH derin düşünme modu aktif edilerek matematik ve mantık çözüm doğruluğu artırıldı (~3.7 sn/grup).
+- 1050px yüksek görsel netliği ve 2’şerli × 2 paralel tarama ile hem hız hem doğruluk dengelendi.
+
+---
+
+## [v2.13.4] — 17.12.2026
+**Cevap Kontrolü Bekleme Sorunu Giderildi (1.3 sn Yanıt)**
+- Zaman aşımına takılan modeller yerine 1.3 sn içinde yanıt veren gemini-3.5-flash-lite modeli ilk sıraya alındı.
+- Kör adım adım çözüm özeti (solutionSummary) korunarak 10 sorunun birkaç saniyede kontrol edilmesi sağlandı.
+
+---
+
 ## [v2.13.3] — 17.12.2026
 **Cevap Kontrolü 2.5x Hızlandırıldı**
 - Cevap kontrolü 3’erli gruplar ve 2 paralel istek havuzuyla çalışacak şekilde hızlandırıldı.
