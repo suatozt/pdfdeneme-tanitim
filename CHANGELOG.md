@@ -4,6 +4,12 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.13.8] — 17.12.2026
+**Cevap Kontrol Raporunda "Cevabı Biliyorum, Bana Güven" Onayı**
+- Cevap Kontrol Raporu penceresine "Cevabı Biliyorum, Bana Güven" butonu eklendi; öğretmen mevcut cevabı onayladığında ders yeniden "Kontrol Edildi" (Kontrol ✓) durumuna geçer.
+
+---
+
 ## [v2.13.7] — 17.12.2026
 **Sınav Raporunda Cevap Kontrolü Durum Tiki**
 - Sınav Listesindeki "Sınav Raporu" açılır penceresine her ders için yapay zeka cevap kontrolü durumu (Kontrol ✓ / Kontrol: X Uyarı / Kontrol —) eklendi.
