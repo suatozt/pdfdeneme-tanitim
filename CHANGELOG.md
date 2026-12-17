@@ -4,6 +4,13 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.13.7] — 17.12.2026
+**Sınav Raporunda Cevap Kontrolü Durum Tiki**
+- Sınav Listesindeki "Sınav Raporu" açılır penceresine her ders için yapay zeka cevap kontrolü durumu (Kontrol ✓ / Kontrol: X Uyarı / Kontrol —) eklendi.
+- Kontrol edilen derslerin durumu sınav ayarlarına kaydedilerek sayfa yenilense de kalıcı hale getirildi.
+
+---
+
 ## [v2.13.6] — 17.12.2026
 **Cevap Kontrol Edildi Rozeti & Hover Özeti**
 - Cevapları Kontrol Et butonunun yanına kontrol edilen dersler için "Kontrol Edildi" / uyarı rozeti eklendi.
