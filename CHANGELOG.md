@@ -4,6 +4,13 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.13.2] — 17.12.2026
+**Cevap Kontrolü Zaman Aşımı (504) Giderildi**
+- Cevap kontrolünde hızlı Gemini 3.8 Flash modeli önceliklendirildi ve model başına 18 sn zaman aşımı koruması eklendi.
+- Sorular 2’şerli gruplar halinde çözülerek Vercel 504 zaman aşımı hatası önlendi.
+
+---
+
 ## [v2.13.1] — 17.12.2026
 **Cevap Kontrolü Çözüm Kalitesi Güçlendirildi**
 - Cevap kontrolü ücretsiz Gemini 4 Hydrogen ve Gemini 3.8 Flash akıl yürütme modellerine yükseltildi.
