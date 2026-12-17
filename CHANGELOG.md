@@ -4,6 +4,13 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.13.6] — 17.12.2026
+**Cevap Kontrol Edildi Rozeti & Hover Özeti**
+- Cevapları Kontrol Et butonunun yanına kontrol edilen dersler için "Kontrol Edildi" / uyarı rozeti eklendi.
+- Rozetin üzerine gelindiğinde kontrol sonucunu (doğru ve olası hatalı soru özetini) gösterir; tıklandığında detaylı raporu yeniden açar.
+
+---
+
 ## [v2.13.5] — 17.12.2026
 **Cevap Kontrolünde Yüksek Düşünme (HIGH Thinking) Aktif Edildi**
 - gemini-3.5-flash-lite modelinde ThinkingLevel.HIGH derin düşünme modu aktif edilerek matematik ve mantık çözüm doğruluğu artırıldı (~3.7 sn/grup).
