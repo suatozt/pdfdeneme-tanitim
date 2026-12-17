@@ -4,6 +4,13 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.13.1] — 17.12.2026
+**Cevap Kontrolü Çözüm Kalitesi Güçlendirildi**
+- Cevap kontrolü ücretsiz Gemini 4 Hydrogen ve Gemini 3.8 Flash akıl yürütme modellerine yükseltildi.
+- Sorular işaretli şık gösterilmeden (kör çözüm) adım adım işlem özetiyle çözülüp karşılaştırılır; görsel netliği artırıldı ve 3’erli gruplarla doğruluk yükseltildi.
+
+---
+
 ## [v2.13.0] — 17.12.2026
 **Yapay Zeka ile Hızlı Cevap Kontrolü**
 - Öğretmen Soru Panelindeki "Kazanımları Getir" butonunun yanına "Cevapları Kontrol Et" butonu eklendi.

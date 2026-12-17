@@ -5,7 +5,7 @@
 
   <p>
     <a href="https://pdfdeneme.vercel.app"><strong>🌐 Canlı Uygulamaya Git (pdfdeneme.vercel.app)</strong></a> •
-    <a href="CHANGELOG.md"><strong>📋 Sürüm Notları (v2.13.0)</strong></a>
+    <a href="CHANGELOG.md"><strong>📋 Sürüm Notları (v2.13.1)</strong></a>
   </p>
 
   <p>
