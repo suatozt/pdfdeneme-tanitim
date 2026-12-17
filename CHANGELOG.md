@@ -4,6 +4,13 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.13.0] — 17.12.2026
+**Yapay Zeka ile Hızlı Cevap Kontrolü**
+- Öğretmen Soru Panelindeki "Kazanımları Getir" butonunun yanına "Cevapları Kontrol Et" butonu eklendi.
+- Seçili dersteki çoktan seçmeli sorular düşük token tüketimli ücretsiz Gemini Flash Lite modeliyle çözülüp işaretli cevaplarla karşılaştırılır; olası hatalı cevaplar tek tıkla düzeltme seçeneğiyle raporlanır.
+
+---
+
 ## [v2.12.1] — 15.12.2026
 **Ders Başlığı Altındaki İlk Soru Boşluğu Sabitlendi**
 - Ayarlardan sorular arası boşluk artırıldığında tek sütunlu ders başlık şeritlerinin hemen altındaki ilk sorunun üst boşluğunun artması engellendi; ilk soru her zaman varsayılan kompakt boşlukta kalır.
