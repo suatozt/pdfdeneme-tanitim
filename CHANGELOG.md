@@ -4,6 +4,13 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.14.0] — 19.12.2026
+**Büyük Sınıf & Kitapçık Rozetleri (Başlık, Alt Bilgi ve Orta Çizgi)**
+- Tüm kitapçık başlık şablonları (Yayınevi, MEB Antetli, Modern, Minimal) büyük sınıf numarası (8, 7, 6, 5 SINIF) ve büyük kitapçık türü (A / B KİTAPÇIK) rozetleriyle yeniden tasarlandı.
+- İç sayfa üst bilgisine, her sayfanın alt kısmına ve sütun ortasındaki dikey çizgi yazısının yanına sınıf ve kitapçık bilgisi eklendi.
+
+---
+
 ## [v2.13.9] — 18.12.2026
 **Excel Cevap Anahtarı Ders İsimleri Kısaltıldı**
 - Excel cevap anahtarı aktarımında "T.C. İnkılap Tarihi ve Atatürkçülük" dersi "İnkılap", "Din Kültürü ve Ahlak Bilgisi" dersi "Din.Kül.ve Ahl.Bil", "İngilizce (Yabancı Dil)" dersi ise "İngilizce" olarak kaydedilir.
