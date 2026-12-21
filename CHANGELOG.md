@@ -4,6 +4,12 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.14.2] — 21.12.2026
+**Dizgide Farklı Derse Soru Taşıma Engellendi**
+- Kitapçık Stüdyosunda soruları sürükle-bırak veya yukarı/aşağı oklarıyla taşırken farklı bir derse geçiş yapılması tamamen engellendi; sorular yalnızca kendi dersleri içinde sıralanabilir.
+
+---
+
 ## [v2.14.1] — 21.12.2026
 **Yapay Zeka Zaman Aşımı & Yoğun Saat Dayanıklılığı Artırıldı**
 - Model ve çözüm algoritması korunarak sunucu zaman aşımı süresi 18 sn’den 35 sn’ye çıkarıldı ve zaman aşımı 503 yerine gerçek 504 koduyla ayrıştırıldı.
