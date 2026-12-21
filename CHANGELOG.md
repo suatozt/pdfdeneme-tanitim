@@ -4,6 +4,13 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.14.1] — 21.12.2026
+**Yapay Zeka Zaman Aşımı & Yoğun Saat Dayanıklılığı Artırıldı**
+- Model ve çözüm algoritması korunarak sunucu zaman aşımı süresi 18 sn’den 35 sn’ye çıkarıldı ve zaman aşımı 503 yerine gerçek 504 koduyla ayrıştırıldı.
+- Yoğun saatlerdeki 503/429 yanıtları için otomatik kademeli yeniden deneme (2 sn / 4 sn) eklendi.
+
+---
+
 ## [v2.14.0] — 19.12.2026
 **Büyük Sınıf & Kitapçık Rozetleri (Başlık, Alt Bilgi ve Orta Çizgi)**
 - Tüm kitapçık başlık şablonları (Yayınevi, MEB Antetli, Modern, Minimal) büyük sınıf numarası (8, 7, 6, 5 SINIF) ve büyük kitapçık türü (A / B KİTAPÇIK) rozetleriyle yeniden tasarlandı.
