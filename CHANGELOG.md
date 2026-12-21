@@ -4,6 +4,13 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.14.3] — 21.12.2026
+**Tüm Dersler Görünümünde Soru Sıralama Hatası Düzeltildi**
+- Öğretmen Soru Panelinde "Tüm Dersler" görünümündeyken farklı bir dersin sorusu sürüklendiğinde yanlış dersin sıralanması hatası giderildi.
+- Soruların kendi dersi dışındaki başka bir dersin kartına bırakılması da engellendi.
+
+---
+
 ## [v2.14.2] — 21.12.2026
 **Dizgide Farklı Derse Soru Taşıma Engellendi**
 - Kitapçık Stüdyosunda soruları sürükle-bırak veya yukarı/aşağı oklarıyla taşırken farklı bir derse geçiş yapılması tamamen engellendi; sorular yalnızca kendi dersleri içinde sıralanabilir.
