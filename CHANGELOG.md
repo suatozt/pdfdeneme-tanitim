@@ -4,6 +4,12 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.14.4] — 26.12.2026
+**Sınav Listesi Tablosu Tam Ekrana Sığdırıldı**
+- Sınav Listesi tablosundaki sütun boşlukları ve başlık genişliği optimize edilerek sağdaki "İşlemler" ve "Sınavı Sil" ikonunun taşması/kesilmesi giderildi.
+
+---
+
 ## [v2.14.3] — 21.12.2026
 **Tüm Dersler Görünümünde Soru Sıralama Hatası Düzeltildi**
 - Öğretmen Soru Panelinde "Tüm Dersler" görünümündeyken farklı bir dersin sorusu sürüklendiğinde yanlış dersin sıralanması hatası giderildi.
