@@ -4,6 +4,12 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.14.5] — 26.12.2026
+**Oturum Sütununda Sözel / Sayısal / Sözel + Sayısal Gösterimi**
+- Sınav Listesindeki Oturum sütunu artık "Genel Deneme" yerine seçilen oturum türüne göre Sözel, Sayısal, Özel veya Sözel + Sayısal olarak gösterilir.
+
+---
+
 ## [v2.14.4] — 26.12.2026
 **Sınav Listesi Tablosu Tam Ekrana Sığdırıldı**
 - Sınav Listesi tablosundaki sütun boşlukları ve başlık genişliği optimize edilerek sağdaki "İşlemler" ve "Sınavı Sil" ikonunun taşması/kesilmesi giderildi.
