@@ -4,6 +4,13 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.14.6] — 28.12.2026
+**PDF İndirme Dosya Adı Türkçe Karakter & Kısa İsim Düzeltmesi**
+- PDF indirirken dosya adındaki Türkçe karakterlerin "_" olarak bozulması ve okul adının dosya adını uzatması giderildi.
+- Dosya adı artık kısa ve temiz şekilde "<Deneme Adı> - <A/B> Kitapçığı.pdf" olarak indirilir.
+
+---
+
 ## [v2.14.5] — 26.12.2026
 **Oturum Sütununda Sözel / Sayısal / Sözel + Sayısal Gösterimi**
 - Sınav Listesindeki Oturum sütunu artık "Genel Deneme" yerine seçilen oturum türüne göre Sözel, Sayısal, Özel veya Sözel + Sayısal olarak gösterilir.
