@@ -4,6 +4,12 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.14.7] — 28.12.2026
+**Cevap Kontrolünde "Doğru Cevap Şıklarda Yok" Uyarısı**
+- Yapay zeka modelleri ve çözüm altyapısı korunarak, çözülen doğru cevabın şıklarda bulunmadığı sorular için "Şıklarda Yok (!)" uyarısı ve bulunan sonucun açıklaması eklendi.
+
+---
+
 ## [v2.14.6] — 28.12.2026
 **PDF İndirme Dosya Adı Türkçe Karakter & Kısa İsim Düzeltmesi**
 - PDF indirirken dosya adındaki Türkçe karakterlerin "_" olarak bozulması ve okul adının dosya adını uzatması giderildi.
