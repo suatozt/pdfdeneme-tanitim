@@ -4,6 +4,13 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.15.0] — 29.12.2026
+**Yazılı Oluştur (Tek Ders) & Sadeleştirilmiş Genel Ayarlar**
+- Yeni Sınav Oluştur ekranına "Yazılı Oluştur (Tek Ders)" seçeneği eklendi; herhangi bir ders veya özel ders seçilerek doğrudan tek derslik yazılı kağıdı oluşturulabilir.
+- Genel Ayarlar bölümünden kullanılmayan "1. Dönem / 2. Dönem" seçimi ve "Mevcut kayıtlı tüm sınavları da bu bilgilerle güncelle" seçeneği kaldırıldı.
+
+---
+
 ## [v2.14.7] — 28.12.2026
 **Cevap Kontrolünde "Doğru Cevap Şıklarda Yok" Uyarısı**
 - Yapay zeka modelleri ve çözüm altyapısı korunarak, çözülen doğru cevabın şıklarda bulunmadığı sorular için "Şıklarda Yok (!)" uyarısı ve bulunan sonucun açıklaması eklendi.
