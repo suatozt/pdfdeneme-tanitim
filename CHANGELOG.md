@@ -4,6 +4,12 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.15.1] — 29.12.2026
+**Tek Adımda Hızlı Yazılı Oluşturma**
+- "Yazılı Oluştur (Tek Ders)" seçildiğinde ikinci adıma geçmeden doğrudan "Sınavı Oluştur ve Soru Eklemeye Geç" butonuyla sınav oluşturulur ve otomatik olarak soru ekleme ekranı açılır.
+
+---
+
 ## [v2.15.0] — 29.12.2026
 **Yazılı Oluştur (Tek Ders) & Sadeleştirilmiş Genel Ayarlar**
 - Yeni Sınav Oluştur ekranına "Yazılı Oluştur (Tek Ders)" seçeneği eklendi; herhangi bir ders veya özel ders seçilerek doğrudan tek derslik yazılı kağıdı oluşturulabilir.
