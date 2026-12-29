@@ -4,6 +4,13 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.16.0] — 29.12.2026
+**Sadeleştirilmiş Yeni Üyelik & Sonradan Kurum Bilgisi Girişi**
+- İlk kayıt formu "Yeni Üyelik" olarak sadeleştirildi; yalnızca Ad Soyad, Kullanıcı Adı, E-posta ve Şifre ile hızlıca üyelik oluşturulabilir.
+- Üyelik tamamlandığında doğrudan Okul & Kurum Bilgileri (Genel Ayarlar) ekranı açılır; kullanıcı isterse okul adını ve kurum kodunu buradan girebilir.
+
+---
+
 ## [v2.15.3] — 29.12.2026
 **Baskı Dizgisi İkonu Yazıcı Simgesiyle Değiştirildi**
 - Sınav Listesindeki "Baskı Dizgisini Aç" butonunun göz ikonu daha anlaşılır olan yazıcı (Printer) ikonu ile değiştirildi.
