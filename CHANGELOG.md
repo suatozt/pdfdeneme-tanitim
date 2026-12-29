@@ -4,6 +4,12 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.15.3] — 29.12.2026
+**Baskı Dizgisi İkonu Yazıcı Simgesiyle Değiştirildi**
+- Sınav Listesindeki "Baskı Dizgisini Aç" butonunun göz ikonu daha anlaşılır olan yazıcı (Printer) ikonu ile değiştirildi.
+
+---
+
 ## [v2.15.2] — 29.12.2026
 **Yeni Sınav Oluşturma Sonrası Doğrudan Soru Ekleme Ekranı**
 - Sözel, Sayısal ve Sözel + Sayısal sınavlar da dahil olmak üzere yeni bir sınav oluşturulduğunda doğrudan soru ekleme ekranına yönlendirme sağlandı.
