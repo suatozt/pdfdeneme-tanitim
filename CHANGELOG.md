@@ -4,6 +4,12 @@ Bu sayfada **PDFDeneme** platformuna eklenen tüm yeni özellikler ve iyileştir
 
 ---
 
+## [v2.15.2] — 29.12.2026
+**Yeni Sınav Oluşturma Sonrası Doğrudan Soru Ekleme Ekranı**
+- Sözel, Sayısal ve Sözel + Sayısal sınavlar da dahil olmak üzere yeni bir sınav oluşturulduğunda doğrudan soru ekleme ekranına yönlendirme sağlandı.
+
+---
+
 ## [v2.15.1] — 29.12.2026
 **Tek Adımda Hızlı Yazılı Oluşturma**
 - "Yazılı Oluştur (Tek Ders)" seçildiğinde ikinci adıma geçmeden doğrudan "Sınavı Oluştur ve Soru Eklemeye Geç" butonuyla sınav oluşturulur ve otomatik olarak soru ekleme ekranı açılır.
